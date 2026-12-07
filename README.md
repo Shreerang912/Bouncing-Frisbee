@@ -13,7 +13,7 @@ it has a similar concept of making it bounce, so i thought, can this be a frisbe
 <img src="Images/image.png" alt="alt text" height="300">
 <img src="Images/image-1.png" alt="alt text" height="300">
 
-<a href="hhttps://www.youtube.com/watch?v=enMXcSOMgAg">
+<a href="https://www.youtube.com/watch?v=enMXcSOMgAg">
   <img src="Images/image-2.png" alt="Watch the video" height="400">
 </a>
 
