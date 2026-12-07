@@ -18,7 +18,7 @@ it has a similar concept of making it bounce, so i thought, can this be a frisbe
 </a>
 
 
-# Recommended Slicer Settings
+## Recommended Slicer Settings
 
 | Setting | Recommended value |
 |---|---|
